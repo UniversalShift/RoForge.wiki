@@ -8,12 +8,11 @@ Welcome to the RoForge mod and texture pack creation guide! This guide shows you
 - **Image Editor**: For creating icons or textures (e.g., GIMP, Canva).
 - **Zip Tool**: To package mods (e.g., 7-Zip or built-in OS zipping).
 - **Icon**: A 64x64 PNG (e.g., a lightning bolt for optimization mods).
-- **Optional**: Access to FastFlags list (e.g., [FastFlags List](https://github.com/1x4z_1/1)) for mod ideas.
 
 ## Mod Creation Basics
 Mods and texture packs are packaged as `.zip` files with a `mod_config.rfmod` JSON file and an optional `icon.png`. The `mod_config.rfmod` defines:
 - `name`: Mod name (e.g., "Performance Boost").
-- `type`: Either "mod" (FastFlags or scripts) or "texture" (file replacements).
+- `type`: Either "mod" (FastFlags) or "texture" (file replacements).
 - `conflicts`: Array of mod names that conflict (usually empty).
 - `fast_flags`: JSON object of FastFlags (for mods, e.g., FPS unlock).
 - `replace_files`: Array of file replacements (for texture packs, e.g., custom textures).
