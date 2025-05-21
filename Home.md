@@ -16,7 +16,7 @@ RoForge is a custom launcher for Roblox that simplifies modding. With a global m
 ## Wiki Navigation
 Explore our wiki to level up your RoForge skills:
 - **[Mod and Texture Pack Creation Guide](https://github.com/UniversalShift/RoForge/wiki/Mod-Creation)**: Learn to make FastFlags mods or custom textures.
-- **[User-Made Mod Showcase](https://github.com/UniversalShift/RoForge/wiki/User-Made-Mod-Showcase)**: Check out awesome community mods and submit your own!
+- **[User-Made Mod Showcase](https://github.com/UniversalShift/RoForge/wiki/User%E2%80%90Made-Mod-Showcase)**: Check out awesome community mods and submit your own!
 - **FAQ** (coming soon): Answers to common questions.
 - **Troubleshooting** (coming soon): Fix bugs and crashes.
 
