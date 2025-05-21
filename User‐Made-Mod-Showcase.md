@@ -15,7 +15,6 @@ Here are some example mods to inspire you, created with RoForge’s system. Subm
 
 ## Submission Guidelines
 - **Format**: Submit as a `.zip` with `mod_config.rfmod` and optional `icon.png` (64x64 PNG, like our lightning bolt).
-- **Content**: Mods should enhance Roblox without crashing. Test FastFlags from the [FastFlags List](https://github.com/1x4z_1/1).
 - **Description**: Include a name, type (mod/texture), and what it does (e.g., “Lowers ping by 10 ms!”).
 
 Join the modding party on [GitHub](https://github.com/UniversalShift/RoForge). Let’s make Roblox better together!
