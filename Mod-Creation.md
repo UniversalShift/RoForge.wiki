@@ -55,8 +55,6 @@ Add the following JSON to `mod_config.rfmod`. This mod unlocks FPS, disables ads
 - `FFlagAdServiceEnabled: "False"`: Disables in-game ads for a cleaner interface.
 - `FFlagDebugDisplayFPS: "True"`: Shows an FPS counter to monitor performance.
 
-*Source*: These are from [FastFlags List](https://github.com/1x4z_1/1).
-
 ### Step 3: Add an Icon
 1. Use a 64x64 PNG named `icon.png` (e.g., a lightning bolt for performance).
 2. Place it in the `PerformanceBoost` folder. If you don’t have one, skip this, and RoForge will use `play.png`.
@@ -145,7 +143,6 @@ Add the following JSON to `mod_config.rfmod`. This replaces the default skybox t
 ## Best Practices
 - **Test Mods**: Always test in a non-critical Roblox game to avoid crashes. FastFlags like `DFIntRenderClampRoughnessMax` can cause black screens, so stick to stable ones.
 - **Icon Design**: Use 64x64 PNGs with high contrast (e.g., bright lightning bolt on dark background) for clarity in RoForge’s UI.
-- **FastFlags Source**: Use reliable lists like [FastFlags List](https://github.com/1x4z_1/1) to avoid experimental flags.
 - **File Replacements**: Ensure replacement textures match the original’s size and format (e.g., PNG or DDS). Check Roblox’s texture paths in the game files.
 - **Backup Mods**: Keep copies of your `.zip` files before importing, as RoForge overwrites `ExternalMods` on re-import.
 - **Performance**: Monitor FPS and ping (your modpack hit 110-115 ms!) using the FPS counter (`FFlagDebugDisplayFPS`). Remove heavy FastFlags if lag occurs.
