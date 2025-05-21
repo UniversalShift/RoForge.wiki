@@ -10,8 +10,8 @@ RoForge is a custom launcher for Roblox that simplifies modding. With a global m
 ## Quick Start
 1. **Download RoForge**: Grab it from [UniversalShift/RoForge](https://github.com/UniversalShift/RoForge).
 2. **Install**: Run the installer. If Windows Defender flags it, don’t worry—it’s safe! Check the code yourself.
-3. **Create a Modpack**: Use Tab 1 to set up a modpack, then add mods in Tab 2.
-4. **Mod Away**: Import mods or create your own (see below)!
+3. **Create a Modpack**: Create your Modpack well... Using create button ofc!
+4. **Mods!!**: Import mods or create your own (see below)!
 
 ## Wiki Navigation
 Explore our wiki to level up your RoForge skills:
