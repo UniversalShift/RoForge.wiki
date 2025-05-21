@@ -1,6 +1,6 @@
 # User-Made Mod Showcase ⚡
 
-Welcome to the **RoForge User-Made Mod Showcase**, where the community’s creativity shines! RoForge’s modding system lets you craft everything from performance boosters (like cutting ping to 110 ms!) to stunning texture packs. Browse awesome mods below, and share your own to join the fun!
+Welcome to the **RoForge User-Made Mod Showcase**, where the community’s creativity shines! RoForge’s modding system lets you craft everything from performance boosters (like lowering ping!) to stunning texture packs. Browse awesome mods below, and share your own to join the fun!
 
 ## How to Submit a Mod
 Made a cool mod or texture pack? Here’s how to get it featured:
