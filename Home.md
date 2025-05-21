@@ -26,6 +26,6 @@ Got a mod idea? Found a bug? Want to make RoForge shinier? Join the fun:
 - **Report Issues**: Open an issue on [GitHub](https://github.com/UniversalShift/RoForge/issues).
 - **Contribute**: Suggest features or code fixes via pull requests!
 
-Thanks for using RoForge—let’s make Roblox epic together! 🚀
+Thanks for using RoForge!
 
 ![Lightning Bolt](https://raw.githubusercontent.com/UniversalShift/RoForge/main/lightning_bolt.png)
