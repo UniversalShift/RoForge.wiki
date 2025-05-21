@@ -7,7 +7,7 @@ Made a cool mod or texture pack? Here’s how to get it featured:
 1. **Create Your Mod**: Follow the [Mod and Texture Pack Creation Guide](https://github.com/UniversalShift/RoForge/wiki/Mod-Creation) to build a FastFlags mod or texture pack.
 
 ## Featured Mods
-Here are some example mods to inspire you, created with RoForge’s system. Submit yours to replace these!
+Your mod could appear here!
 
 | Mod Name | Type | Description | Creator | Download |
 |----------|------|-------------|---------|----------|
