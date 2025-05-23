@@ -1,6 +1,6 @@
 # RoForge Mod and Texture Pack Creation Guide
 
-*IT WAS MADE BY AI BECAUSE I'M TOO LAZY.*
+*THIS TUTORIAL WAS MADE BY AI BECAUSE I'M TOO LAZY.*
 
 Welcome to the RoForge mod and texture pack creation guide! This guide shows you how to create mods and texture packs for the RoForge app, which enhances Roblox with custom FastFlags and file replacements. RoForge supports a global mod system, letting you use mods across all modpacks. We'll cover two examples: a mod using FastFlags to tweak gameplay and a texture pack replacing a Roblox texture.
 
